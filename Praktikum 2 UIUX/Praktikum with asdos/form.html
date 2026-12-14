@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slurp Slurp</title>
+</head>
+<body>
+    <h1>Menu Slurp</h1>
+    <p style="font-size: 18px;">pesan sesuai dengan yang tertera di menu kami</p>
+
+    <form action="http://www.blackgoosebistro.com/pizza.php" method="post">
+        <fieldset>
+            <legend>Informasi Pemesanan</legend>
+            <p>
+                <label for="Costomername">Nama:</label>
+                <input type="text" id="Costomername" name="Costomername" required>
+            </p>
+
+            <p>
+                <label for="Alamat">Address:</label>
+                <input type="text" id="Alamat" name="Alamat" required>
+            </p>
+
+            <p>
+                <label for="Telephone">No Telp:</label>
+                <input type="number" id="Telephone" name="Telephone" required>
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </p>
+                <label for=":intruction">Delivery Instruction</label><br>
+                <textarea 
+                    name="intruction" 
+                    id="intruction"
+                    rows="4"
+                    cols="50"
+                    maxlength="400"
+                    placeholder="no more than 400 words"
+                ></textarea>
+        </fieldset>
+    
+
+        <fieldset>
+            <legend>Design your dream slurp cream</legend>
+            <p><strong>Slurp specs</strong></p>
+            <p>Choose the size of your drink !!</p>
+
+            <p>
+                <input type="radio" name="crust" id="classic" value="Mini Slurp" required>
+                <label for="Mini Slurp">Mini Slurp</label><br>
+                
+                <input type="radio" name="crust" id="classic" value="Small Slurp" required>
+                <label for="Small Slurp">Small Slurp</label><br>
+                
+                <input type="radio" name="crust" id="classic" value="Medium Slurp" required>
+                <label for="Medium Slurp">Medium Slurp</label><br>
+                
+                <input type="radio" name="crust" id="classic" value="Large Slurp" required>
+                <label for="Large Slurp">Large Slurp</label><br>
+                
+                <input type="radio" name="crust" id="classic" value="Mega Slurp" required>
+                <label for="Mega Slurp">Mega Slurp</label><br>
+            </p>
+
+            <p><strong>Toppings</strong></p>
+
+            <p>
+                <input type="checkbox" name="Toppings" id="classic" value="Boba">
+                <label for="Boba">Boba</label><br>
+                
+                <input type="checkbox" name="Toppings" id="classic" value="Whip Cream">
+                <label for="Whip Cream">Whip Cream</label><br>
+                
+                <input type="checkbox" name="Toppings" id="classic" value="Oreo Crumbs">
+                <label for="Oreo Crumbs">Oreo Crumbs</label><br>
+                
+                <input type="checkbox" name="Toppings" id="classic" value="Bubble Rainbow">
+                <label for="Bubble Rainbow">Bubble Rainbow</label><br>
+                
+                <input type="checkbox" name="Toppings" id="classic" value="Grass Jelly">
+                <label for="Grass Jelly">Grass Jelly</label><br>
+
+                <input type="checkbox" name="Toppings" id="classic" value="Cream Cheese">
+                <label for="Cream Cheese">Cream Cheese</label><br>
+
+                <input type="checkbox" name="Toppings" id="classic" value="Aloe Vera">
+                <label for="Aloe Vera">Aloe Vera</label><br>
+            </p>
+
+            <p>
+                <label for="Quantity">Quantity:</label>
+                <select name="Quantity" id="quantity" required>
+                    <option value="">--Choose Quantity--</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                </select>
+            </p>
+        </fieldset> 
+        
+        <p>
+            <input type="submit" value="submit">
+            <input type="reset" value="reset">
+        </p>
+    </form>
+</body>
+</html>
